@@ -1,1 +1,1 @@
-Welcome to the geometr-a-analit-ca wiki!
+Bienvenido a la geometría analítica 
